@@ -1,0 +1,33 @@
+# Java and Maven
+target/
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+.run/
+
+# React and Node.js
+node_modules/
+dist/
+build/
+
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+
+# Backup files
+*.zip
+*.bak
